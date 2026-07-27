@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs and local data
+*.log
+logs/
+data/
+exports/
+backups/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE settings
+.vscode/
+.idea/
